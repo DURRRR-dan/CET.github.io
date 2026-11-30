@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CET Practice · 英语四级研习室</title>
+  <link rel="icon" href="images/logo.svg">
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/papers.css">
+  <link rel="stylesheet" href="css/index.css">
+  <script defer src="data/papers.js"></script>
+  <script defer src="js/main.js"></script>
+  <script defer src="js/papers.js"></script>
+</head>
+<body data-page="home">
+  <header id="site-header"></header>
+  <main class="container home-main">
+    <section class="hero">
+      <div class="hero-graph" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <span class="hero-tag"><span data-icon="cap" data-size="16"></span> 大学英语四级 · CET-4</span>
+        <h1>英语四级研习室</h1>
+        <p>从整卷练习到成绩复盘，按考试节奏练好每一道题。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="papers.html"><span data-icon="edit" data-size="16"></span>开始练习</a>
+          <a class="btn btn-secondary" href="result.html"><span data-icon="chart" data-size="16"></span>查看我的成绩</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true"></div>
+    </section>
+    <section class="stat-strip panel" aria-label="试卷概览">
+      <div class="stat"><span class="stat-icon blue" data-icon="papers" data-size="24"></span><div><div class="stat-value">3 <small>套</small></div><span class="stat-label">收录试卷</span></div></div>
+      <div class="stat"><span class="stat-icon green" data-icon="clock" data-size="24"></span><div><div class="stat-value">125 <small>分钟</small></div><span class="stat-label">单套考试时长</span></div></div>
+      <div class="stat"><span class="stat-icon ochre" data-icon="award" data-size="25"></span><div><div class="stat-value">710 <small>分</small></div><span class="stat-label">试卷总分</span></div></div>
+      <div class="stat"><span class="stat-icon violet" data-icon="layers" data-size="25"></span><div><div class="stat-value">4 <small>部分</small></div><span class="stat-label">考试题型</span></div></div>
+    </section>
+    <section aria-labelledby="papers-title" class="home-papers">
+      <div class="section-heading">
+        <div><h2 id="papers-title">本期试卷</h2><p>2026年6月大学英语四级考试</p></div>
+        <a class="more-papers" href="papers.html">全部试卷 <span data-icon="chevron" data-size="14"></span></a>
+      </div>
+      <div id="paper-grid" class="paper-grid"></div>
+    </section>
+    <aside class="data-note"><span data-icon="info" data-size="17"></span><span>试卷说明：本期三套试卷均为课程示例，题目、答案及听力材料仅供模拟练习。</span></aside>
+  </main>
+  <footer id="site-footer"></footer>
+</body>
+</html>

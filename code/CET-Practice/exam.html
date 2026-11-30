@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>在线考试 · CET Practice 英语四级研习室</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/exam.css">
+  <script src="data/papers.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/scoring.js" defer></script>
+  <script src="js/exam.js" defer></script>
+</head>
+<body data-page="exam">
+  <header id="site-header"></header>
+  <main class="container exam-main">
+    <nav class="exam-breadcrumb" aria-label="当前位置"><a href="papers.html">历年真题</a><span aria-hidden="true">/</span>在线考试</nav>
+    <section class="exam-missing" id="exam-missing" hidden>
+      <h1>未找到这套试卷</h1>
+      <p>请返回试卷列表，选择要练习的试卷。</p>
+      <a class="exam-action primary" href="papers.html">选择试卷</a>
+    </section>
+    <div id="exam-workspace" hidden>
+      <div class="exam-heading">
+        <div><h1 id="exam-title"></h1><p id="paper-info"></p></div>
+        <div class="exam-clock"><span>剩余时间</span><strong role="timer" id="exam-time"></strong></div>
+      </div>
+      <div class="exam-layout">
+        <section class="exam-sheet" aria-labelledby="question-title">
+          <div class="exam-sheet-head"><span class="exam-part" id="section-name"></span><span id="question-position"></span></div>
+          <div class="exam-sheet-body">
+            <h2 id="question-title" tabindex="-1"></h2>
+            <div id="listening-player" class="exam-player" hidden>
+              <p>听力音频<span id="audio-label"></span></p>
+              <audio id="question-audio" preload="metadata" controls aria-label="听力音频"></audio>
+              <p id="audio-notice" class="exam-note" hidden></p>
+            </div>
+            <div id="reading-passage" class="exam-passage" lang="en" hidden></div>
+            <p id="question-prompt" class="exam-prompt" lang="en"></p>
+            <div id="response-area"></div>
+          </div>
+          <div class="exam-controls">
+            <button type="button" class="exam-action" id="prev-question">上一题</button>
+            <span class="exam-save" id="save-status" role="status"></span>
+            <button type="button" class="exam-action primary" id="next-question">下一题</button>
+          </div>
+        </section>
+        <aside class="exam-card" aria-labelledby="card-title">
+          <div class="exam-card-head"><h2 id="card-title">答题卡</h2><span id="answer-count"></span></div>
+          <progress id="exam-progress" value="0" max="1" aria-label="答题进度"></progress>
+          <div class="exam-key"><span><i></i>未答</span><span><i class="filled"></i>已答</span><span><i class="selected"></i>当前</span></div>
+          <div id="answer-card"></div>
+          <button type="button" class="exam-action primary exam-submit" id="submit-paper">提交试卷</button>
+        </aside>
+      </div>
+    </div>
+    <dialog id="submit-dialog" aria-labelledby="submit-heading" aria-describedby="submit-summary">
+      <h2 id="submit-heading">确认提交试卷？</h2>
+      <p id="submit-summary"></p>
+      <div class="exam-dialog-actions">
+        <button type="button" class="exam-action" id="cancel-submit" autofocus>继续答题</button>
+        <button type="button" class="exam-action primary" id="confirm-submit">确认交卷</button>
+      </div>
+    </dialog>
+  </main>
+  <footer id="site-footer"></footer>
+</body>
+</html>

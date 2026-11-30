@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>用户登录 · CET Practice</title>
+  <link rel="icon" href="images/logo.svg">
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/auth.css">
+  <script defer src="js/main.js"></script>
+  <script defer src="js/auth.js"></script>
+</head>
+<body data-page="login">
+  <header id="site-header"></header>
+  <main class="auth-main">
+    <section class="auth-card panel">
+      <img src="images/logo.svg" width="46" height="46" alt="CET Practice">
+      <h1>用户登录</h1>
+      <p class="auth-caption">登录研习室，继续你的四级练习。</p>
+      <form id="auth-form" novalidate>
+        <label for="username">用户名</label>
+        <div class="input-wrap"><span data-icon="user"></span><input id="username" name="username" type="text" autocomplete="username" placeholder="请输入演示用户名" required></div>
+        <label for="password">密码</label>
+        <div class="input-wrap"><span data-icon="lock"></span><input id="password" name="password" type="password" autocomplete="current-password" placeholder="请输入演示密码" required></div>
+        <p role="status" aria-live="polite" id="form-status" hidden></p>
+        <button class="btn btn-primary auth-submit" type="submit">登录</button>
+      </form>
+      <p class="switch-page">还没有账号？ <a href="register.html">注册账号</a></p>
+      <aside class="auth-note"><span data-icon="info" data-size="16"></span>仅供本机课程演示，请使用虚构的用户名和密码。</aside>
+    </section>
+    <a class="back-home" href="index.html"><span data-icon="home" data-size="15"></span> 返回首页</a>
+  </main>
+  <footer id="site-footer"></footer>
+</body>
+</html>

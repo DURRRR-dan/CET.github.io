@@ -1,0 +1,50 @@
+.section-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 17px; }
+.section-heading h2 { font-size: 25px; margin: 0 0 3px; letter-spacing: .4px; }
+.section-heading p, .catalog-intro p { margin: 0; font-size: 14px; color: var(--muted); }
+.more-papers { display: flex; align-items: center; gap: 4px; font-size: 14px; font-weight: 600; }
+.more-papers:hover { text-decoration: underline; }
+.paper-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 20px; }
+.paper-card { overflow: hidden; background: white; border: 1px solid #d7e0e7; border-radius: 10px; }
+.paper-cover { --tone: #527ba5; --cover: #dfeaf5; --rule: #b4cadd; position: relative; isolation: isolate; height: 92px; background: var(--cover); color: var(--tone); display: flex; flex-direction: column; justify-content: center; padding-left: 22px; overflow: hidden; border-bottom: 1px solid var(--rule); }
+.cover-2 { --tone: #4f837e; --cover: #e0eeea; --rule: #bdd6ce; }
+.cover-3 { --tone: #787492; --cover: #e9e7f1; --rule: #ccc8dc; }
+.cover-title { font: 700 29px/1.1 Georgia, "Times New Roman", serif; letter-spacing: 1px; }
+.cover-date { font: 600 11px/1.8 Arial,sans-serif; letter-spacing: 2.7px; margin-top: 3px; }
+.paper-cover::before { content: ""; position: absolute; z-index: -1; width: 140px; height: 140px; right: -26px; top: -56px; border: 1px solid var(--rule); border-radius: 50%; box-shadow: 0 0 0 9px var(--cover),0 0 0 10px var(--rule),0 0 0 19px var(--cover),0 0 0 20px var(--rule),0 0 0 29px var(--cover),0 0 0 30px var(--rule); }
+.sheet-art { position: absolute; display: grid; align-content: start; right: 34px; top: 17px; width: 80px; height: 111px; padding: 10px 12px; border: 1.5px solid var(--tone); border-radius: 3px; transform: rotate(12deg); background: color-mix(in srgb,var(--cover) 48%,white); box-shadow: 4px 3px 0 var(--cover),5px 4px 0 var(--tone),8px 6px 0 var(--cover),9px 7px 0 var(--tone); }
+.sheet-art b { font: 700 24px/1.2 Georgia,serif; border-bottom: 1px solid var(--tone); padding-bottom: 3px; }
+.sheet-art i { display: block; width: 100%; margin-top: 6px; height: 2px; background: var(--rule); }
+.sheet-art i:last-child { width: 65%; }
+.cover-2 .sheet-art { transform: rotate(8deg); }
+.cover-3 .sheet-art { transform: rotate(14deg); }
+.paper-body { padding: 17px 20px 18px; }
+.card-heading { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
+.card-heading h3 { margin: 0; font-size: 19px; font-weight: 700; }
+.paper-state { display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; padding: 1px 7px; color: #697582; background: #f1f3f5; border-radius: 4px; font-size: 12px; line-height: 1.8; }
+.paper-state::before { content: ""; width: 5px; height: 5px; background: currentColor; border-radius: 50%; }
+.paper-state.ongoing { color: #9b6c21; background: #fbf3e4; }
+.paper-state.complete { color: #397764; background: #eaf5ef; }
+.paper-types { color: #667586; font-size: 14px; margin: 7px 0 11px; }
+.paper-meta { display: flex; gap: 19px; color: #687887; font-size: 13px; margin-bottom: 15px; }
+.paper-meta span { display: inline-flex; align-items: center; gap: 5px; }
+.paper-start { min-height: 38px; width: 100%; color: #355a80; background: #f0f5f9; border-color: #cad8e5; font-size: 14px; padding: 7px 12px; }
+.paper-start:hover { background: #e3edf6; }
+.data-note { display: flex; align-items: flex-start; gap: 9px; font-size: 13px; color: #627487; margin-top: 20px; background: #eaf0f5; border: 1px solid #dce5ed; padding: 10px 14px; border-radius: 6px; }
+.data-note .icon { margin-top: 2px; }
+.catalog-main { padding-block: 34px 10px; }
+.catalog-intro { margin-bottom: 25px; }
+.catalog-intro h1 { font-size: 34px; margin: 6px 0; }
+.catalog-batch { display: inline-flex; align-items: center; gap: 7px; color: var(--primary); font-size: 14px; }
+@media(max-width:1000px) {
+  .paper-grid { gap: 13px; }
+  .paper-body { padding: 14px; }
+  .card-heading h3 { font-size: 17px; }
+}
+@media(max-width:780px) {
+  .paper-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+@media(max-width:580px) {
+  .paper-grid { grid-template-columns: 1fr; }
+  .paper-cover { height: 80px; }
+  .paper-body { padding: 16px 18px; }
+}
